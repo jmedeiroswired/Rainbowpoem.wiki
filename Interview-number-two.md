@@ -1,0 +1,5 @@
+Unknown Speaker  0:00  
+Briefly, I'm just exploring the idea of doing a longer storey leading up to Tokyo for for Wired. So really, I mean, I'm, I'm quite curious to hear more about, you know, your work and the app that's developed. Maybe we can start. Give me a little bit. I mean, I've and I know I saw some of the I listened to some of the interviews you gave them podcasts. Do give me a more background on on the actual storey. I mean, how did you get involved in something like this?
+
+Unknown Speaker  0:35  
+Yeah, good question. Okay. So going way back. And I did my PhD. So I guess personally is like I'm a passionate athlete myself. So this area means a lot to me. But also way, way back, I think was in 2014. I literally 15 Sorry, I was being ready HD and looking at Actually how heavy menstrual bleeding specifically effects iron deficiency and iron status. And because my PhD was focused on efficiency initially, and I went to the London medicine,
